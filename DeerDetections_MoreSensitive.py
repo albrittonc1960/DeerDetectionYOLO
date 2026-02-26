@@ -4,7 +4,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-# Get directory from user
+# Get directory from user first
 print("="*60)
 print("DEER DETECTION SCRIPT - YOLOv8 AI Version")
 print("="*60)

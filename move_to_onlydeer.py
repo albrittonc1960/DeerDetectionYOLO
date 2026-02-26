@@ -5,7 +5,7 @@ print("="*60)
 print("MOVE FILES TO OnlyDeer SUBFOLDER")
 print("="*60)
 
-# Get source directory from user
+# Get source directory from user first
 source_dir = input("\nEnter the path to the folder with images: ").strip()
 source_dir = source_dir.strip('"').strip("'")
 
